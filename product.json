@@ -2,9 +2,9 @@
   "name": "Telegram Username Profile Checker API",
   "brand": "NumberChecker",
   "repository": "numberchecker-ai/telegram-username-profile-checker-api",
-  "description": "Asynchronous bulk Telegram username profile verification API for NumberChecker.",
+  "description": "Historical examples for Telegram Username Profile Checker. The current NumberChecker API reference does not list this integration.",
   "official_site": "https://numberchecker.ai",
-  "landing_page": "https://numberchecker.ai/products/telegram-username-profile-checker",
+  "landing_page": null,
   "canonical_docs": null,
   "base_url": "https://api.numberchecker.ai",
   "auth": {
@@ -12,20 +12,7 @@
     "header": "X-API-Key"
   },
   "mode": "async",
-  "endpoints": {
-    "create_task": {
-      "method": "POST",
-      "path": "/v1/tasks"
-    },
-    "get_task": {
-      "method": "POST",
-      "path": "/v1/gettasks"
-    },
-    "balance": {
-      "method": "GET",
-      "path": "/v1/balance"
-    }
-  },
+  "endpoints": {},
   "input": {
     "format": "text",
     "one_per_line": true,
@@ -53,13 +40,13 @@
       ],
       "fields_note": "CSV header read from the current signed-in sample endpoint on 2026-10-30; preserve exact order and duplicate names.",
       "min_billable_numbers": 0,
-      "available": true,
-      "product_id": 80
+      "product_id": 80,
+      "status": "historical"
     }
   ],
   "pricing_url": "https://numberchecker.ai/pricing",
   "maintainer": "NumberChecker",
   "license": "MIT",
-  "last_reviewed": "2026-10-30",
-  "documentation_status": "product_specific_hosted_guide_unavailable"
+  "last_reviewed": "2026-12-14",
+  "status": "historical"
 }
